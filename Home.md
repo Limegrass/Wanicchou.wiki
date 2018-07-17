@@ -1,5 +1,5 @@
-# Documentation
+## Documentation
 * User Manual
 
-# Contributing
+## Contributing
 * Adding a search provider
