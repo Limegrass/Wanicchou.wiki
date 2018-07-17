@@ -2,8 +2,11 @@
 Make sure you are connected to the internet.
 Type a word in the search box at the top of the application, and hit enter to begin a search for the designated search provider.
 If the search succeeded, but did not provide an expected result, try changing the Match Type setting, or checking related words in the button that appears at the bottom.
+
 For Sanseido.biz as the definition source, if an English word is entered, it will automatically attempt an English-Japanese translation.
+
 If you have AnkiDroid install, a pink floating action button will allow you to import your search as a card into AnkiDroid.
+
 You can add context and usage notes to the word found, given you choose to save searched words into your offline database. This option is off by default, to keep the app light-weight, but is available in the settings.
 
 ## Settings
