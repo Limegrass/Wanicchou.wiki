@@ -1,5 +1,5 @@
 ## Documentation
-* User Manual
+* [User Manual](#user-manual)
 
 ## Contributing
-* Adding a search provider
+* [Adding a search provider](#adding-a-search-provider)
